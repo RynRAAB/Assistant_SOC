@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ESSAI-001",
+    "description": "18 connexions TCP de 192.0.2.29 vers 198.51.100.76, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.29",
+      "dst_ip": "198.51.100.76",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 18,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "8080 (100%)",
+      "duree_mediane_par_connexion_s": 0.031,
+      "duree_max_par_connexion_s": 0.247,
+      "paquets_moyens_source_vers_destination": 2.6,
+      "paquets_moyens_destination_vers_source": 2.1,
+      "octets_total_source_vers_destination": 2912,
+      "octets_total_destination_vers_source": 1266,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "ESSAI-002",
+    "description": "292 connexions UDP de 192.0.2.112 vers 198.51.100.41, sur 2 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.112",
+      "dst_ip": "198.51.100.41",
+      "protocole": "UDP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 292,
+      "ports_destination_distincts": 2,
+      "ports_destination_principaux": "53 (100%), 137 (0%)",
+      "duree_mediane_par_connexion_s": 0.0,
+      "duree_max_par_connexion_s": 42.313,
+      "paquets_moyens_source_vers_destination": 2.8,
+      "paquets_moyens_destination_vers_source": 2.2,
+      "octets_total_source_vers_destination": 31084,
+      "octets_total_destination_vers_source": 60772,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "ESSAI-003",
+    "description": "45 connexions TCP de 192.0.2.117 vers 198.51.100.1, sur 5 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.117",
+      "dst_ip": "198.51.100.1",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 45,
+      "ports_destination_distincts": 5,
+      "ports_destination_principaux": "21 (20%), 443 (20%), 22 (20%)",
+      "duree_mediane_par_connexion_s": 0.001,
+      "duree_max_par_connexion_s": 0.001,
+      "paquets_moyens_source_vers_destination": 1.6,
+      "paquets_moyens_destination_vers_source": 1.0,
+      "octets_total_source_vers_destination": 252,
+      "octets_total_destination_vers_source": 162,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "ESSAI-004",
+    "description": "30 connexions TCP de 192.0.2.245 vers 198.51.100.185, sur 5 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.245",
+      "dst_ip": "198.51.100.185",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 30,
+      "ports_destination_distincts": 5,
+      "ports_destination_principaux": "443 (33%), 80 (17%), 22 (17%)",
+      "duree_mediane_par_connexion_s": 0.0,
+      "duree_max_par_connexion_s": 0.001,
+      "paquets_moyens_source_vers_destination": 1.5,
+      "paquets_moyens_destination_vers_source": 1.0,
+      "octets_total_source_vers_destination": 150,
+      "octets_total_destination_vers_source": 120,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "ESSAI-005",
+    "description": "140 connexions TCP de 192.0.2.225 vers 198.51.100.185, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.225",
+      "dst_ip": "198.51.100.185",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 140,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "21 (100%)",
+      "duree_mediane_par_connexion_s": 0.0,
+      "duree_max_par_connexion_s": 10.41,
+      "paquets_moyens_source_vers_destination": 5.0,
+      "paquets_moyens_destination_vers_source": 7.3,
+      "octets_total_source_vers_destination": 7581,
+      "octets_total_destination_vers_source": 11844,
+      "part_connexions_sans_reponse": 0.1
+    }
+  },
+  {
+    "id": "ESSAI-006",
+    "description": "92 connexions TCP de 192.0.2.68 vers 198.51.100.249, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.68",
+      "dst_ip": "198.51.100.249",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 92,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "22 (100%)",
+      "duree_mediane_par_connexion_s": 6.239,
+      "duree_max_par_connexion_s": 14.308,
+      "paquets_moyens_source_vers_destination": 11.2,
+      "paquets_moyens_destination_vers_source": 16.5,
+      "octets_total_source_vers_destination": 92496,
+      "octets_total_destination_vers_source": 126270,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "ESSAI-007",
+    "description": "10643 connexions TCP de 192.0.2.129 vers 198.51.100.196, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.129",
+      "dst_ip": "198.51.100.196",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 10643,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "80 (100%)",
+      "duree_mediane_par_connexion_s": 85.176,
+      "duree_max_par_connexion_s": 118.348,
+      "paquets_moyens_source_vers_destination": 5.6,
+      "paquets_moyens_destination_vers_source": 4.5,
+      "octets_total_source_vers_destination": 3230791,
+      "octets_total_destination_vers_source": 88276401,
+      "part_connexions_sans_reponse": 0.25
+    }
+  },
+  {
+    "id": "ESSAI-008",
+    "description": "9 connexions TCP de 192.0.2.46 vers 198.51.100.130, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.46",
+      "dst_ip": "198.51.100.130",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 9,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "443 (100%)",
+      "duree_mediane_par_connexion_s": 0.332,
+      "duree_max_par_connexion_s": 119.095,
+      "paquets_moyens_source_vers_destination": 6.6,
+      "paquets_moyens_destination_vers_source": 5.8,
+      "octets_total_source_vers_destination": 3834,
+      "octets_total_destination_vers_source": 22447,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "ESSAI-009",
+    "description": "14 connexions TCP de 192.0.2.234 vers 198.51.100.28, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.234",
+      "dst_ip": "198.51.100.28",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 14,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "8080 (100%)",
+      "duree_mediane_par_connexion_s": 0.037,
+      "duree_max_par_connexion_s": 0.204,
+      "paquets_moyens_source_vers_destination": 3.8,
+      "paquets_moyens_destination_vers_source": 4.0,
+      "octets_total_source_vers_destination": 66225,
+      "octets_total_destination_vers_source": 1153,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "ESSAI-010",
+    "description": "403 connexions TCP de 192.0.2.223 vers 198.51.100.161, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.223",
+      "dst_ip": "198.51.100.161",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 403,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "80 (100%)",
+      "duree_mediane_par_connexion_s": 26.019,
+      "duree_max_par_connexion_s": 109.113,
+      "paquets_moyens_source_vers_destination": 6.1,
+      "paquets_moyens_destination_vers_source": 1.7,
+      "octets_total_source_vers_destination": 263379,
+      "octets_total_destination_vers_source": 8163,
+      "part_connexions_sans_reponse": 0.44
+    }
+  }
+]

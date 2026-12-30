@@ -1,0 +1,23 @@
+lues                            3,119,345
+vides                             288,602
+doublons                              203
+valeur essentielle illisible            0
+durée négative                        115
+gardées                         2,830,425
+
+Par étiquette : nombre de flux, première et dernière heure
+BENIGN                          2,272,780  03/07 08:55 -> 07/07 17:02
+DoS Hulk                          231,072  05/07 10:43 -> 05/07 11:07
+PortScan                          158,930  07/07 13:05 -> 07/07 15:23
+DDoS                              128,027  07/07 15:56 -> 07/07 16:16
+DoS GoldenEye                      10,293  05/07 11:10 -> 05/07 11:19
+FTP-Patator                         7,938  04/07 09:17 -> 04/07 10:30
+SSH-Patator                         5,897  04/07 14:09 -> 04/07 15:11
+DoS slowloris                       5,796  05/07 09:01 -> 05/07 14:25
+DoS Slowhttptest                    5,499  05/07 10:15 -> 05/07 10:37
+Bot                                 1,966  07/07 09:34 -> 07/07 12:59
+Web Attack - Brute Force            1,507  06/07 09:15 -> 06/07 10:00
+Web Attack - XSS                      652  06/07 10:15 -> 06/07 10:35
+Infiltration                           36  06/07 14:19 -> 06/07 15:45
+Web Attack - Sql Injection             21  06/07 10:40 -> 06/07 10:42
+Heartbleed                             11  05/07 15:12 -> 05/07 15:32

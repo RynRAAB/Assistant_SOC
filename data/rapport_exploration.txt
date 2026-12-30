@@ -1,0 +1,111 @@
+
+=== Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+Lignes : 225,745 | vides : 0 | doublons exacts : 2
+Durée nulle : 34 | négative : 2
+NaN      : {'Flow Bytes/s': 4}
+Infinity : {'Flow Bytes/s': 30, 'Flow Packets/s': 34}
+Date (exemple) : 7/7/2017 3:30 | heures présentes : [3, 4, 5]
+  DDoS                              128,027
+  BENIGN                             97,718
+
+=== Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+Lignes : 286,467 | vides : 0 | doublons exacts : 1
+Durée nulle : 371 | négative : 36
+NaN      : {'Flow Bytes/s': 15}
+Infinity : {'Flow Bytes/s': 356, 'Flow Packets/s': 371}
+Date (exemple) : 7/7/2017 1:00 | heures présentes : [1, 2, 3]
+  PortScan                          158,930
+  BENIGN                            127,537
+
+=== Friday-WorkingHours-Morning.pcap_ISCX.csv
+Lignes : 191,033 | vides : 0 | doublons exacts : 2
+Durée nulle : 122 | négative : 9
+NaN      : {'Flow Bytes/s': 28}
+Infinity : {'Flow Bytes/s': 94, 'Flow Packets/s': 122}
+Date (exemple) : 7/7/2017 8:59 | heures présentes : [8, 9, 10, 11, 12]
+  BENIGN                            189,067
+  Bot                                 1,966
+
+=== Monday-WorkingHours.pcap_ISCX.csv
+Lignes : 529,918 | vides : 0 | doublons exacts : 34
+Durée nulle : 437 | négative : 15
+NaN      : {'Flow Bytes/s': 64}
+Infinity : {'Flow Bytes/s': 373, 'Flow Packets/s': 437}
+Date (exemple) : 03/07/2017 08:55:58 | heures présentes : [1, 2, 3, 4, 5, 8, 9, 10, 11, 12]
+  BENIGN                            529,918
+
+=== Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+Lignes : 288,602 | vides : 0 | doublons exacts : 142
+Durée nulle : 207 | négative : 4
+NaN      : {'Flow Bytes/s': 18}
+Infinity : {'Flow Bytes/s': 189, 'Flow Packets/s': 207}
+Date (exemple) : 6/7/2017 1:00 | heures présentes : [1, 2, 3, 4, 5]
+  BENIGN                            288,566
+  Infiltration                           36
+
+=== Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+Lignes : 458,968 | vides : 288,602 | doublons exacts : 1
+Durée nulle : 135 | négative : 11
+NaN      : {'Flow Bytes/s': 20}
+Infinity : {'Flow Bytes/s': 115, 'Flow Packets/s': 135}
+Date (exemple) : 6/7/2017 8:59 | heures présentes : [8, 9, 10, 11, 12]
+  BENIGN                            168,186
+  Web Attack - Brute Force            1,507
+  Web Attack - XSS                      652
+  Web Attack - Sql Injection             21
+
+=== Tuesday-WorkingHours.pcap_ISCX.csv
+Lignes : 445,909 | vides : 0 | doublons exacts : 4
+Durée nulle : 264 | négative : 17
+NaN      : {'Flow Bytes/s': 201}
+Infinity : {'Flow Bytes/s': 63, 'Flow Packets/s': 264}
+Date (exemple) : 4/7/2017 8:54 | heures présentes : [1, 2, 3, 4, 5, 8, 9, 10, 11, 12]
+  BENIGN                            432,074
+  FTP-Patator                         7,938
+  SSH-Patator                         5,897
+
+=== Wednesday-workingHours.pcap_ISCX.csv
+Lignes : 692,703 | vides : 0 | doublons exacts : 17
+Durée nulle : 1,297 | négative : 21
+NaN      : {'Flow Bytes/s': 1008}
+Infinity : {'Flow Bytes/s': 289, 'Flow Packets/s': 1297}
+Date (exemple) : 5/7/2017 8:42 | heures présentes : [1, 2, 3, 4, 5, 8, 9, 10, 11, 12]
+  BENIGN                            440,031
+  DoS Hulk                          231,073
+  DoS GoldenEye                      10,293
+  DoS slowloris                       5,796
+  DoS Slowhttptest                    5,499
+  Heartbleed                             11
+
+=== TOTAL : 2,830,743 flux non vides, 8 fichiers
+  BENIGN                          2,273,097   80.300%
+  DoS Hulk                          231,073    8.163%
+  PortScan                          158,930    5.614%
+  DDoS                              128,027    4.523%
+  DoS GoldenEye                      10,293    0.364%
+  FTP-Patator                         7,938    0.280%
+  SSH-Patator                         5,897    0.208%
+  DoS slowloris                       5,796    0.205%
+  DoS Slowhttptest                    5,499    0.194%
+  Bot                                 1,966    0.069%
+  Web Attack - Brute Force            1,507    0.053%
+  Web Attack - XSS                      652    0.023%
+  Infiltration                           36    0.001%
+  Web Attack - Sql Injection             21    0.001%
+  Heartbleed                             11    0.000%
+
+=== IP source la plus fréquente par attaque
+  DoS Hulk                       172.16.0.1       100% des flux
+  PortScan                       172.16.0.1       100% des flux
+  DDoS                           172.16.0.1       100% des flux
+  DoS GoldenEye                  172.16.0.1       100% des flux
+  FTP-Patator                    172.16.0.1       100% des flux
+  SSH-Patator                    172.16.0.1       100% des flux
+  DoS slowloris                  172.16.0.1       100% des flux
+  DoS Slowhttptest               172.16.0.1       100% des flux
+  Web Attack - Brute Force       172.16.0.1       100% des flux
+  Bot                            205.174.165.73   36% des flux
+  Web Attack - XSS               172.16.0.1       100% des flux
+  Infiltration                   192.168.10.8     100% des flux
+  Web Attack - Sql Injection     172.16.0.1       100% des flux
+  Heartbleed                     172.16.0.1       100% des flux

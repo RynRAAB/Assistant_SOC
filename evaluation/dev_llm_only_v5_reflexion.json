@@ -1,0 +1,414 @@
+{
+  "mode": "baseline",
+  "prompt_version": "v5",
+  "parametres": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "temperature": 0.2,
+    "seed": 42,
+    "max_tokens": 8000,
+    "chat_template_kwargs": {
+      "enable_thinking": true,
+      "medium_effort": true
+    }
+  },
+  "resultats": [
+    {
+      "id": "ESSAI-001",
+      "valide": true,
+      "analyse": {
+        "summary": "L'alerte signale 18 connexions TCP courtes (médiane 31 ms) depuis 192.0.2.29 vers 198.51.100.76 sur le port 8080, toutes avec réponse, sur une fenêtre de 60 s. Le volume et le pattern correspondent à un trafic web / proxy ordinaire plutôt qu'à un scan, une force brute ou un beacon C2.",
+        "incident_type": "normal",
+        "severity": {
+          "level": "low",
+          "justification": "Nombre modeste de connexions (0,3 /s), un seul port de destination, durées très courtes, pas de connexions sans réponse ; rien ne suggère une activité malveillante."
+        },
+        "indicators": [
+          "src_ip : 192.0.2.29",
+          "dst_ip : 198.51.100.76",
+          "dst_port : 8080",
+          "protocol : TCP",
+          "connections : 18",
+          "observation_window_s : 60",
+          "median_duration_s : 0.031",
+          "max_duration_s : 0.247",
+          "avg_pkts_src_to_dst : 2.6",
+          "avg_pkts_dst_to_src : 2.1",
+          "total_bytes_src_to_dst : 2912",
+          "total_bytes_dst_to_src : 1266",
+          "no_response_ratio : 0.0"
+        ],
+        "mitre_techniques": [],
+        "next_checks": [
+          "Vérifier si 198.51.100.76 héberge un service légitime sur le port 8080 (proxy, API, interface d'administration).",
+          "Consulter les logs applicatifs (HTTP, proxy) pour confirmer la nature des requêtes (GET/POST, user‑agent, codes de réponse).",
+          "Confirmer l'appartenance de 192.0.2.29 au réseau interne (poste utilisateur, serveur, scanner autorisé)."
+        ],
+        "sources": [],
+        "confidence": 0.73
+      },
+      "erreur": null,
+      "latence_s": 4.16,
+      "tokens": 2012
+    },
+    {
+      "id": "ESSAI-002",
+      "valide": true,
+      "analyse": {
+        "summary": "L'alerte signale 292 flux UDP en 60 secondes depuis 192.0.2.112 vers 198.51.100.41, presque exclusivement sur le port 53 (DNS) avec une trace mineure sur le port 137 (NetBIOS). Les volumes de paquets et d'octets sont faibles, aucune connexion n'est sans réponse, ce qui est compatible avec une activité de résolution DNS normale.",
+        "incident_type": "normal",
+        "severity": {
+          "level": "low",
+          "justification": "Le trafic correspond à un pattern typique de requêtes DNS (port 53) avec peu de données échangées et aucune anomalie telle que des réponses absentes ou des ports inhabituels en volume significatif."
+        },
+        "indicators": [
+          "src_ip : 192.0.2.112",
+          "dst_ip : 198.51.100.41",
+          "protocole : UDP",
+          "fenetre_observation_s : 60",
+          "connexions : 292",
+          "ports_destination_distincts : 2",
+          "ports_destination_principaux : 53 (100%), 137 (0%)",
+          "duree_mediane_par_connexion_s : 0.0",
+          "duree_max_par_connexion_s : 42.313",
+          "paquets_moyens_source_vers_destination : 2.8",
+          "paquets_moyens_destination_vers_source : 2.2",
+          "octets_total_source_vers_destination : 31084",
+          "octets_total_destination_vers_source : 60772",
+          "part_connexions_sans_reponse : 0.0"
+        ],
+        "mitre_techniques": [],
+        "next_checks": [
+          "Vérifier les logs DNS du résolveur 198.51.100.41 pour confirmer le volume de requêtes attendu depuis 192.0.2.112",
+          "Confirmer que 192.0.2.112 est un poste légitime du réseau (inventaire, DHCP, AD)",
+          "Surveiller une éventuelle augmentation soudaine du nombre de requêtes ou l'apparition de ports inhabituels"
+        ],
+        "sources": [],
+        "confidence": 0.73
+      },
+      "erreur": null,
+      "latence_s": 4.88,
+      "tokens": 2053
+    },
+    {
+      "id": "ESSAI-003",
+      "valide": true,
+      "analyse": {
+        "summary": "L'alerte signale 45 connexions TCP très brèves (≈1 ms) depuis 192.0.2.117 vers 198.51.100.1, réparties sur 5 ports de destination (notamment 21, 22, 443). Le volume de données échangé est négligeable et aucune connexion n'est restée sans réponse, ce qui est typique d'une activité de balayage de ports.",
+        "incident_type": "scan",
+        "severity": {
+          "level": "medium",
+          "justification": "Le nombre élevé de connexions courtes vers plusieurs ports en une minute indique un scan réseau suspect, mais il n'y a pas de signe d'exploitation réussie ni d'impact sur les services."
+        },
+        "indicators": [
+          "src_ip : 192.0.2.117",
+          "dst_ip : 198.51.100.1",
+          "protocole : TCP",
+          "connexions : 45",
+          "fenetre_observation_s : 60",
+          "ports_destination_distincts : 5",
+          "ports_destination_principaux : 21 (20%), 443 (20%), 22 (20%)",
+          "duree_mediane_par_connexion_s : 0.001",
+          "duree_max_par_connexion_s : 0.001",
+          "paquets_moyens_source_vers_destination : 1.6",
+          "paquets_moyens_destination_vers_source : 1.0",
+          "octets_total_source_vers_destination : 252",
+          "octets_total_destination_vers_source : 162",
+          "part_connexions_sans_reponse : 0.0"
+        ],
+        "mitre_techniques": [
+          "T1590.005"
+        ],
+        "next_checks": [
+          "Vérifier si l'adresse source 192.0.2.117 appartient au réseau interne ou à un partenaire connu.",
+          "Consulter les logs du pare‑feu / IDS pour d'autres alertes provenant de la même source.",
+          "Examiner les journaux des services ciblés (FTP, SSH, HTTPS) pour détecter d'éventuelles tentatives d'authentification.",
+          "Corréler avec d'éventuelles détections de reconnaissance sur d'autres cibles."
+        ],
+        "sources": [],
+        "confidence": 0.75
+      },
+      "erreur": null,
+      "latence_s": 5.89,
+      "tokens": 2249
+    },
+    {
+      "id": "ESSAI-004",
+      "valide": true,
+      "analyse": {
+        "summary": "L'alerte signale 30 connexions TCP très courtes (≤1 ms) depuis 192.0.2.245 vers 198.51.100.185, réparties sur 5 ports de destination (principalement 443, 80, 22) en 60 secondes. Le volume de données échangé est négligeable et aucune connexion n'est restée sans réponse, ce qui est typique d'une activité de reconnaissance de ports.",
+        "incident_type": "scan",
+        "severity": {
+          "level": "medium",
+          "justification": "Le motif (nombreuses connexions rapides vers plusieurs ports, durée quasi nulle, très peu de données) correspond à un balayage de ports. Aucun signe de compromission ou d'impact n'est visible, mais l'activité est anormale et mérite investigation."
+        },
+        "indicators": [
+          "src_ip : 192.0.2.245",
+          "dst_ip : 198.51.100.185",
+          "protocole : TCP",
+          "fenetre_observation_s : 60",
+          "connexions : 30",
+          "ports_destination_distincts : 5",
+          "ports_destination_principaux : 443 (33%), 80 (17%), 22 (17%)",
+          "duree_mediane_par_connexion_s : 0.0",
+          "duree_max_par_connexion_s : 0.001",
+          "paquets_moyens_source_vers_destination : 1.5",
+          "paquets_moyens_destination_vers_source : 1.0",
+          "octets_total_source_vers_destination : 150",
+          "octets_total_destination_vers_source : 120",
+          "part_connexions_sans_reponse : 0.0"
+        ],
+        "mitre_techniques": [
+          "T1046"
+        ],
+        "next_checks": [
+          "Vérifier si l'adresse source 192.0.2.245 appartient au réseau interne ou à un partenaire connu.",
+          "Consulter les logs du pare-feu / IDS pour d'autres alertes provenant de la même source.",
+          "Examiner les journaux de l'hôte cible (198.51.100.185) pour détecter d'éventuelles connexions réussies ou des anomalies postérieures.",
+          "Corréler avec d'éventuelles tentatives d'authentification sur les ports 22, 80, 443.",
+          "Évaluer la nécessité de bloquer ou de surveiller l'IP source."
+        ],
+        "sources": [],
+        "confidence": 0.7
+      },
+      "erreur": null,
+      "latence_s": 4.88,
+      "tokens": 2269
+    },
+    {
+      "id": "ESSAI-005",
+      "valide": true,
+      "analyse": {
+        "summary": "L'alerte signale 140 connexions TCP en 60 secondes depuis 192.0.2.225 vers 198.51.100.185 sur le port 21 (FTP). La majorité des connexions sont très courtes (médiane 0 s) et 10 % n'ont pas reçu de réponse, ce qui est compatible avec des tentatives automatisées d'authentification.",
+        "incident_type": "force_brute",
+        "severity": {
+          "level": "medium",
+          "justification": "Volume élevé de connexions vers un service d'authentification en peu de temps, sans preuve de compromission ni de succès d'authentification."
+        },
+        "indicators": [
+          "src_ip : 192.0.2.225",
+          "dst_ip : 198.51.100.185",
+          "dst_port : 21",
+          "connexions : 140",
+          "fenetre_observation_s : 60",
+          "part_connexions_sans_reponse : 0.1"
+        ],
+        "mitre_techniques": [
+          "T1110",
+          "T1110.001"
+        ],
+        "next_checks": [
+          "Consulter les logs du serveur FTP (198.51.100.185) pour identifier les échecs d'authentification et toute connexion réussie provenant de 192.0.2.225.",
+          "Vérifier si l'adresse source 192.0.2.225 appartient à un hôte interne connu ou à un VPN, et examiner cet hôte pour d'éventuels signes de compromission."
+        ],
+        "sources": [],
+        "confidence": 0.6
+      },
+      "erreur": null,
+      "latence_s": 3.88,
+      "tokens": 2042
+    },
+    {
+      "id": "ESSAI-006",
+      "valide": true,
+      "analyse": {
+        "summary": "L'alerte signale 92 connexions TCP en 60 secondes depuis 192.0.2.68 vers 198.51.100.249 sur le port 22 (SSH). Toutes les connexions ont reçu une réponse, durent en moyenne 6 s et échangent plusieurs dizaines de paquets dans les deux sens, ce qui suggère des tentatives répétées d'authentification plutôt qu'un simple scan.",
+        "incident_type": "force_brute",
+        "severity": {
+          "level": "medium",
+          "justification": "Le volume élevé de connexions SSH en peu de temps est anormal et compatible avec une attaque par force brute, mais aucun échec d'authentification ni compromission n'est directement observé dans l'alerte."
+        },
+        "indicators": [
+          "src_ip : 192.0.2.68",
+          "dst_ip : 198.51.100.249",
+          "protocole : TCP",
+          "port_destination : 22",
+          "connexions : 92",
+          "fenetre_observation_s : 60",
+          "duree_mediane_par_connexion_s : 6.239",
+          "duree_max_par_connexion_s : 14.308",
+          "paquets_moyens_src_vers_dst : 11.2",
+          "paquets_moyens_dst_vers_src : 16.5",
+          "octets_total_src_vers_dst : 92496",
+          "octets_total_dst_vers_src : 126270",
+          "part_connexions_sans_reponse : 0.0"
+        ],
+        "mitre_techniques": [
+          "T1110",
+          "T1110.001",
+          "T1110.003"
+        ],
+        "next_checks": [
+          "Consulter les logs d'authentification SSH sur 198.51.100.249 pour identifier des échecs de connexion répétés depuis 192.0.2.68.",
+          "Vérifier si 192.0.2.68 est un hôte légitime (ex. serveur CI/CD, bastion) ou s'il présente des signes de compromission.",
+          "Examiner les règles de pare‑feu / IDS pour limiter le taux de connexions SSH par source.",
+          "Corréler avec d'autres alertes (ex. tentatives sur d'autres ports, trafic sortant suspect) pour détecter une campagne plus large."
+        ],
+        "sources": [],
+        "confidence": 0.6
+      },
+      "erreur": null,
+      "latence_s": 4.5,
+      "tokens": 2190
+    },
+    {
+      "id": "ESSAI-007",
+      "valide": true,
+      "analyse": {
+        "summary": "Une seule adresse source (192.0.2.129) a ouvert 10 643 connexions TCP vers 198.51.100.196 sur le port 80 en 60 secondes, avec une durée médiane de 85 s et 25 % de connexions sans réponse. Le volume de trafic entrant vers la destination (≈ 88 Mo) est très supérieur au trafic sortant, ce qui suggère une sollicitation intensive d'un service HTTP.",
+        "incident_type": "deni_de_service",
+        "severity": {
+          "level": "high",
+          "justification": "Le nombre très élevé de connexions par seconde (≈ 177 c/s) depuis une unique source vers un service web, combiné à une proportion notable de connexions sans réponse, est typique d'une tentative de saturation (HTTP flood) pouvant dégrader ou rendre indisponible le service cible."
+        },
+        "indicators": [
+          "src_ip : 192.0.2.129",
+          "dst_ip : 198.51.100.196",
+          "protocole : TCP",
+          "fenetre_observation_s : 60",
+          "connexions : 10643",
+          "port_destination : 80",
+          "duree_mediane_connexion_s : 85.176",
+          "duree_max_connexion_s : 118.348",
+          "part_connexions_sans_reponse : 0.25",
+          "octets_source_vers_destination : 3230791",
+          "octets_destination_vers_source : 88276401"
+        ],
+        "mitre_techniques": [
+          "T1498",
+          "T1499"
+        ],
+        "next_checks": [
+          "Consulter les logs du serveur web (access/error) pour confirmer le taux de requêtes HTTP et identifier d'éventuels codes d'erreur 5xx.",
+          "Vérifier l'utilisation CPU / mémoire / sockets du serveur pendant la fenêtre d'alerte.",
+          "Corréler l'adresse source avec des listes de réputation (threat intel) et rechercher d'autres alertes similaires provenant de la même IP.",
+          "Analyser les captures de paquets (si disponibles) pour confirmer que les connexions sont bien établies (three‑way handshake) et non de simples SYN.",
+          "Évaluer la mise en place de rate‑limiting / WAF pour le port 80."
+        ],
+        "sources": [],
+        "confidence": 0.62
+      },
+      "erreur": null,
+      "latence_s": 5.93,
+      "tokens": 2458
+    },
+    {
+      "id": "ESSAI-008",
+      "valide": true,
+      "analyse": {
+        "summary": "L'alerte signale 9 connexions TCP initiées par 192.0.2.46 vers 198.51.100.130 sur le port 443 pendant une minute. Les connexions sont bidirectionnelles, de courte durée (médiane 0,33 s) avec un volume de données typique d'un trafic HTTPS légitime.",
+        "incident_type": "normal",
+        "severity": {
+          "level": "low",
+          "justification": "Le trafic concerne un seul port standard (443), présente des échanges bidirectionnels normaux, aucune connexion sans réponse et un volume de données cohérent avec une navigation web ou des appels API ordinaires."
+        },
+        "indicators": [
+          "src_ip : 192.0.2.46",
+          "dst_ip : 198.51.100.130",
+          "protocole : TCP",
+          "port_destination : 443",
+          "connexions : 9",
+          "fenetre_observation_s : 60",
+          "duree_mediane_s : 0.332",
+          "duree_max_s : 119.095",
+          "paquets_moyens_src_dst : 6.6",
+          "paquets_moyens_dst_src : 5.8",
+          "octets_src_dst : 3834",
+          "octets_dst_src : 22447",
+          "part_connexions_sans_reponse : 0.0"
+        ],
+        "mitre_techniques": [],
+        "next_checks": [
+          "Vérifier que l'hôte 192.0.2.46 est autorisé à communiquer avec 198.51.100.130 (politique de sortie).",
+          "Inspecter les certificats TLS et les en-têtes HTTP pour confirmer un trafic HTTPS légitime.",
+          "Corréler avec les logs de proxy / firewall pour voir si le volume est habituel pour cet hôte."
+        ],
+        "sources": [],
+        "confidence": 0.86
+      },
+      "erreur": null,
+      "latence_s": 4.48,
+      "tokens": 1959
+    },
+    {
+      "id": "ESSAI-009",
+      "valide": true,
+      "analyse": {
+        "summary": "L'alerte signale 14 connexions TCP courtes (médiane 0,04 s) depuis 192.0.2.234 vers 198.51.100.28 sur le port 8080, avec un échange de paquets bidirectionnel et aucune connexion sans réponse. Le volume de données est modeste (≈66 Ko envoyés, 1 Ko reçus).",
+        "incident_type": "normal",
+        "severity": {
+          "level": "low",
+          "justification": "Le trafic correspond à un usage typique d'un service web/proxy sur le port 8080 : plusieurs requêtes successives, durées courtes, réponse du serveur, pas de signe de balayage, de force brute, de déni de service ou de commande‑et‑contrôle."
+        },
+        "indicators": [
+          "src_ip : 192.0.2.234",
+          "dst_ip : 198.51.100.28",
+          "protocole : TCP",
+          "port_destination : 8080",
+          "connexions : 14",
+          "fenetre_observation_s : 60",
+          "duree_mediane_s : 0.037",
+          "duree_max_s : 0.204",
+          "paquets_src_vers_dst_moyens : 3.8",
+          "paquets_dst_vers_src_moyens : 4.0",
+          "octets_src_vers_dst_total : 66225",
+          "octets_dst_vers_src_total : 1153",
+          "part_connexions_sans_reponse : 0.0"
+        ],
+        "mitre_techniques": [],
+        "next_checks": [
+          "Vérifier que 192.0.2.234 est bien un hôte autorisé à accéder au service sur 8080",
+          "Consulter les logs du serveur 198.51.100.28 (accès, erreurs, authentification) pour confirmer un comportement normal",
+          "S'assurer que le port 8080 correspond à un service attendu (proxy, API, interface d'administration) et non à un service exposé par erreur"
+        ],
+        "sources": [],
+        "confidence": 0.8
+      },
+      "erreur": null,
+      "latence_s": 3.91,
+      "tokens": 2011
+    },
+    {
+      "id": "ESSAI-010",
+      "valide": true,
+      "analyse": {
+        "summary": "L'alerte signale 403 connexions TCP provenant de 192.0.2.223 vers 198.51.100.161 sur le port 80 en 60 secondes. La durée médiane des connexions est de 26 s (max 109 s) et 44 % d'entre elles n'ont reçu aucune réponse du serveur, ce qui suggère un grand nombre de connexions maintenues ouvertes ou abandonnées.",
+        "incident_type": "deni_de_service",
+        "severity": {
+          "level": "medium",
+          "justification": "Le volume de connexions simultanées et le taux élevé de connexions sans réponse sont compatibles avec une tentative d'épuisement de ressources (ex. slow‑HTTP DoS), mais l'impact réel sur le service n'est pas confirmé par l'alerte seule."
+        },
+        "indicators": [
+          "src_ip : 192.0.2.223",
+          "dst_ip : 198.51.100.161",
+          "protocole : TCP",
+          "port_destination : 80",
+          "connexions : 403",
+          "fenetre_observation_s : 60",
+          "duree_mediane_s : 26.019",
+          "duree_max_s : 109.113",
+          "part_connexions_sans_reponse : 0.44",
+          "paquets_moyens_src_vers_dst : 6.1",
+          "paquets_moyens_dst_vers_src : 1.7",
+          "octets_total_src_vers_dst : 263379",
+          "octets_total_dst_vers_src : 8163"
+        ],
+        "mitre_techniques": [
+          "T1498.001",
+          "T1499.001"
+        ],
+        "next_checks": [
+          "Consulter les logs du serveur web (accès, erreurs) pour voir le traitement de ces 403 connexions.",
+          "Vérifier l'utilisation CPU / mémoire / descripteurs de fichiers du serveur pendant la fenêtre d'observation.",
+          "Analyser les captures réseau pour confirmer si les connexions sont des SYN‑only (half‑open) ou des requêtes HTTP complètes.",
+          "Corréler avec d'autres alertes IDS/IPS (ex. détection de SYN flood, slowloris).",
+          "Contrôler la réputation de l'IP source (listes de blocage, threat intel)."
+        ],
+        "sources": [],
+        "confidence": 0.6
+      },
+      "erreur": null,
+      "latence_s": 5.18,
+      "tokens": 2520
+    }
+  ]
+}

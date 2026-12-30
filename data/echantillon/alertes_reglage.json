@@ -1,0 +1,772 @@
+[
+  {
+    "id": "REGLAGE-001",
+    "description": "100 connexions TCP de 192.0.2.148 vers 198.51.100.47, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.148",
+      "dst_ip": "198.51.100.47",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 100,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "22 (100%)",
+      "duree_mediane_par_connexion_s": 5.312,
+      "duree_max_par_connexion_s": 12.736,
+      "paquets_moyens_source_vers_destination": 10.9,
+      "paquets_moyens_destination_vers_source": 16.4,
+      "octets_total_source_vers_destination": 100480,
+      "octets_total_destination_vers_source": 137250,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-002",
+    "description": "10931 connexions TCP de 192.0.2.97 vers 198.51.100.17, sur 997 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.97",
+      "dst_ip": "198.51.100.17",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 10931,
+      "ports_destination_distincts": 997,
+      "ports_destination_principaux": "80 (0%), 1107 (0%), 1022 (0%)",
+      "duree_mediane_par_connexion_s": 0.0,
+      "duree_max_par_connexion_s": 9.605,
+      "paquets_moyens_source_vers_destination": 1.0,
+      "paquets_moyens_destination_vers_source": 1.0,
+      "octets_total_source_vers_destination": 23979,
+      "octets_total_destination_vers_source": 77401,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-003",
+    "description": "355 connexions UDP de 192.0.2.13 vers 198.51.100.149, sur 2 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.13",
+      "dst_ip": "198.51.100.149",
+      "protocole": "UDP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 355,
+      "ports_destination_distincts": 2,
+      "ports_destination_principaux": "53 (100%), 123 (0%)",
+      "duree_mediane_par_connexion_s": 0.049,
+      "duree_max_par_connexion_s": 0.558,
+      "paquets_moyens_source_vers_destination": 2.0,
+      "paquets_moyens_destination_vers_source": 2.0,
+      "octets_total_source_vers_destination": 25906,
+      "octets_total_destination_vers_source": 89600,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-004",
+    "description": "358 connexions UDP de 192.0.2.16 vers 198.51.100.48, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.16",
+      "dst_ip": "198.51.100.48",
+      "protocole": "UDP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 358,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "53 (100%)",
+      "duree_mediane_par_connexion_s": 0.0,
+      "duree_max_par_connexion_s": 11.736,
+      "paquets_moyens_source_vers_destination": 2.5,
+      "paquets_moyens_destination_vers_source": 2.4,
+      "octets_total_source_vers_destination": 37478,
+      "octets_total_destination_vers_source": 90712,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-005",
+    "description": "5026 connexions TCP de 192.0.2.242 vers 198.51.100.16, sur 998 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.242",
+      "dst_ip": "198.51.100.16",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 5026,
+      "ports_destination_distincts": 998,
+      "ports_destination_principaux": "80 (1%), 139 (0%), 22 (0%)",
+      "duree_mediane_par_connexion_s": 0.0,
+      "duree_max_par_connexion_s": 11.011,
+      "paquets_moyens_source_vers_destination": 1.0,
+      "paquets_moyens_destination_vers_source": 1.0,
+      "octets_total_source_vers_destination": 12062,
+      "octets_total_destination_vers_source": 181761,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-006",
+    "description": "91 connexions TCP de 192.0.2.215 vers 198.51.100.43, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.215",
+      "dst_ip": "198.51.100.43",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 91,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "22 (100%)",
+      "duree_mediane_par_connexion_s": 12.338,
+      "duree_max_par_connexion_s": 14.053,
+      "paquets_moyens_source_vers_destination": 13.2,
+      "paquets_moyens_destination_vers_source": 18.9,
+      "octets_total_source_vers_destination": 107136,
+      "octets_total_destination_vers_source": 159842,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-007",
+    "description": "6 connexions TCP de 192.0.2.76 vers 198.51.100.71, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.76",
+      "dst_ip": "198.51.100.71",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 6,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "22 (100%)",
+      "duree_mediane_par_connexion_s": 0.0,
+      "duree_max_par_connexion_s": 1.471,
+      "paquets_moyens_source_vers_destination": 14.0,
+      "paquets_moyens_destination_vers_source": 15.7,
+      "octets_total_source_vers_destination": 5392,
+      "octets_total_destination_vers_source": 13828,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-008",
+    "description": "16 connexions TCP de 192.0.2.228 vers 198.51.100.20, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.228",
+      "dst_ip": "198.51.100.20",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 16,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "8080 (100%)",
+      "duree_mediane_par_connexion_s": 0.031,
+      "duree_max_par_connexion_s": 0.197,
+      "paquets_moyens_source_vers_destination": 2.6,
+      "paquets_moyens_destination_vers_source": 2.1,
+      "octets_total_source_vers_destination": 2556,
+      "octets_total_destination_vers_source": 1126,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-009",
+    "description": "1012 connexions TCP de 192.0.2.134 vers 198.51.100.160, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.134",
+      "dst_ip": "198.51.100.160",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 1012,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "80 (100%)",
+      "duree_mediane_par_connexion_s": 63.135,
+      "duree_max_par_connexion_s": 119.705,
+      "paquets_moyens_source_vers_destination": 7.0,
+      "paquets_moyens_destination_vers_source": 1.0,
+      "octets_total_source_vers_destination": 497782,
+      "octets_total_destination_vers_source": 2204,
+      "part_connexions_sans_reponse": 0.66
+    }
+  },
+  {
+    "id": "REGLAGE-010",
+    "description": "16 connexions TCP de 192.0.2.27 vers 198.51.100.253, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.27",
+      "dst_ip": "198.51.100.253",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 16,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "8080 (100%)",
+      "duree_mediane_par_connexion_s": 0.031,
+      "duree_max_par_connexion_s": 0.285,
+      "paquets_moyens_source_vers_destination": 3.8,
+      "paquets_moyens_destination_vers_source": 3.6,
+      "octets_total_source_vers_destination": 74871,
+      "octets_total_destination_vers_source": 1281,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-011",
+    "description": "12 connexions TCP de 192.0.2.220 vers 198.51.100.209, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.220",
+      "dst_ip": "198.51.100.209",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 12,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "80 (100%)",
+      "duree_mediane_par_connexion_s": 0.033,
+      "duree_max_par_connexion_s": 3.203,
+      "paquets_moyens_source_vers_destination": 2.5,
+      "paquets_moyens_destination_vers_source": 1.9,
+      "octets_total_source_vers_destination": 2147,
+      "octets_total_destination_vers_source": 4297,
+      "part_connexions_sans_reponse": 0.5
+    }
+  },
+  {
+    "id": "REGLAGE-012",
+    "description": "96 connexions TCP de 192.0.2.150 vers 198.51.100.168, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.150",
+      "dst_ip": "198.51.100.168",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 96,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "22 (100%)",
+      "duree_mediane_par_connexion_s": 5.682,
+      "duree_max_par_connexion_s": 13.27,
+      "paquets_moyens_source_vers_destination": 11.0,
+      "paquets_moyens_destination_vers_source": 16.4,
+      "octets_total_source_vers_destination": 96400,
+      "octets_total_destination_vers_source": 131760,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-013",
+    "description": "298 connexions UDP de 192.0.2.239 vers 198.51.100.167, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.239",
+      "dst_ip": "198.51.100.167",
+      "protocole": "UDP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 298,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "53 (100%)",
+      "duree_mediane_par_connexion_s": 0.047,
+      "duree_max_par_connexion_s": 98.905,
+      "paquets_moyens_source_vers_destination": 3.0,
+      "paquets_moyens_destination_vers_source": 2.3,
+      "octets_total_source_vers_destination": 36002,
+      "octets_total_destination_vers_source": 72616,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-014",
+    "description": "12 connexions TCP de 192.0.2.174 vers 198.51.100.16, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.174",
+      "dst_ip": "198.51.100.16",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 12,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "8080 (100%)",
+      "duree_mediane_par_connexion_s": 0.032,
+      "duree_max_par_connexion_s": 0.089,
+      "paquets_moyens_source_vers_destination": 2.5,
+      "paquets_moyens_destination_vers_source": 2.0,
+      "octets_total_source_vers_destination": 1278,
+      "octets_total_destination_vers_source": 840,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-015",
+    "description": "6 connexions TCP de 192.0.2.25 vers 198.51.100.217, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.25",
+      "dst_ip": "198.51.100.217",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 6,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "8080 (100%)",
+      "duree_mediane_par_connexion_s": 0.035,
+      "duree_max_par_connexion_s": 0.071,
+      "paquets_moyens_source_vers_destination": 2.5,
+      "paquets_moyens_destination_vers_source": 2.0,
+      "octets_total_source_vers_destination": 642,
+      "octets_total_destination_vers_source": 420,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-016",
+    "description": "1348 connexions TCP de 192.0.2.160 vers 198.51.100.118, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.160",
+      "dst_ip": "198.51.100.118",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 1348,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "80 (100%)",
+      "duree_mediane_par_connexion_s": 11.605,
+      "duree_max_par_connexion_s": 45.861,
+      "paquets_moyens_source_vers_destination": 5.1,
+      "paquets_moyens_destination_vers_source": 3.0,
+      "octets_total_source_vers_destination": 412369,
+      "octets_total_destination_vers_source": 7429712,
+      "part_connexions_sans_reponse": 0.4
+    }
+  },
+  {
+    "id": "REGLAGE-017",
+    "description": "10 connexions TCP de 192.0.2.202 vers 198.51.100.166, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.202",
+      "dst_ip": "198.51.100.166",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 10,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "8080 (100%)",
+      "duree_mediane_par_connexion_s": 0.032,
+      "duree_max_par_connexion_s": 0.088,
+      "paquets_moyens_source_vers_destination": 2.5,
+      "paquets_moyens_destination_vers_source": 2.0,
+      "octets_total_source_vers_destination": 1065,
+      "octets_total_destination_vers_source": 700,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-018",
+    "description": "12 connexions TCP de 192.0.2.231 vers 198.51.100.186, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.231",
+      "dst_ip": "198.51.100.186",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 12,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "8080 (100%)",
+      "duree_mediane_par_connexion_s": 0.037,
+      "duree_max_par_connexion_s": 0.245,
+      "paquets_moyens_source_vers_destination": 3.5,
+      "paquets_moyens_destination_vers_source": 3.2,
+      "octets_total_source_vers_destination": 43039,
+      "octets_total_destination_vers_source": 935,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-019",
+    "description": "14 connexions TCP de 192.0.2.85 vers 198.51.100.85, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.85",
+      "dst_ip": "198.51.100.85",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 14,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "8080 (100%)",
+      "duree_mediane_par_connexion_s": 0.031,
+      "duree_max_par_connexion_s": 0.204,
+      "paquets_moyens_source_vers_destination": 4.3,
+      "paquets_moyens_destination_vers_source": 4.7,
+      "octets_total_source_vers_destination": 80280,
+      "octets_total_destination_vers_source": 1213,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-020",
+    "description": "854 connexions TCP de 192.0.2.136 vers 198.51.100.171, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.136",
+      "dst_ip": "198.51.100.171",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 854,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "80 (100%)",
+      "duree_mediane_par_connexion_s": 63.125,
+      "duree_max_par_connexion_s": 119.8,
+      "paquets_moyens_source_vers_destination": 7.0,
+      "paquets_moyens_destination_vers_source": 0.5,
+      "octets_total_source_vers_destination": 221122,
+      "octets_total_destination_vers_source": 2144,
+      "part_connexions_sans_reponse": 0.82
+    }
+  },
+  {
+    "id": "REGLAGE-021",
+    "description": "2051 connexions TCP de 192.0.2.180 vers 198.51.100.113, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.180",
+      "dst_ip": "198.51.100.113",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 2051,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "80 (100%)",
+      "duree_mediane_par_connexion_s": 11.446,
+      "duree_max_par_connexion_s": 107.822,
+      "paquets_moyens_source_vers_destination": 5.7,
+      "paquets_moyens_destination_vers_source": 3.7,
+      "octets_total_source_vers_destination": 857797,
+      "octets_total_destination_vers_source": 13480789,
+      "part_connexions_sans_reponse": 0.15
+    }
+  },
+  {
+    "id": "REGLAGE-022",
+    "description": "8 connexions TCP de 192.0.2.43 vers 198.51.100.33, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.43",
+      "dst_ip": "198.51.100.33",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 8,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "443 (100%)",
+      "duree_mediane_par_connexion_s": 41.595,
+      "duree_max_par_connexion_s": 79.442,
+      "paquets_moyens_source_vers_destination": 11.8,
+      "paquets_moyens_destination_vers_source": 11.8,
+      "octets_total_source_vers_destination": 5954,
+      "octets_total_destination_vers_source": 48228,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-023",
+    "description": "101 connexions TCP de 192.0.2.218 vers 198.51.100.21, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.218",
+      "dst_ip": "198.51.100.21",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 101,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "22 (100%)",
+      "duree_mediane_par_connexion_s": 0.0,
+      "duree_max_par_connexion_s": 13.346,
+      "paquets_moyens_source_vers_destination": 10.8,
+      "paquets_moyens_destination_vers_source": 16.3,
+      "octets_total_source_vers_destination": 100448,
+      "octets_total_destination_vers_source": 137250,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-024",
+    "description": "207 connexions TCP de 192.0.2.200 vers 198.51.100.82, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.200",
+      "dst_ip": "198.51.100.82",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 207,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "80 (100%)",
+      "duree_mediane_par_connexion_s": 100.0,
+      "duree_max_par_connexion_s": 105.694,
+      "paquets_moyens_source_vers_destination": 4.3,
+      "paquets_moyens_destination_vers_source": 1.9,
+      "octets_total_source_vers_destination": 102640,
+      "octets_total_destination_vers_source": 240,
+      "part_connexions_sans_reponse": 0.05
+    }
+  },
+  {
+    "id": "REGLAGE-025",
+    "description": "100 connexions TCP de 192.0.2.13 vers 198.51.100.225, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.13",
+      "dst_ip": "198.51.100.225",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 100,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "22 (100%)",
+      "duree_mediane_par_connexion_s": 0.045,
+      "duree_max_par_connexion_s": 19.582,
+      "paquets_moyens_source_vers_destination": 12.9,
+      "paquets_moyens_destination_vers_source": 17.9,
+      "octets_total_source_vers_destination": 106632,
+      "octets_total_destination_vers_source": 146921,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-026",
+    "description": "22 connexions TCP de 192.0.2.152 vers 198.51.100.69, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.152",
+      "dst_ip": "198.51.100.69",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 22,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "80 (100%)",
+      "duree_mediane_par_connexion_s": 0.002,
+      "duree_max_par_connexion_s": 0.005,
+      "paquets_moyens_source_vers_destination": 2.0,
+      "paquets_moyens_destination_vers_source": 0.0,
+      "octets_total_source_vers_destination": 0,
+      "octets_total_destination_vers_source": 0,
+      "part_connexions_sans_reponse": 0.95
+    }
+  },
+  {
+    "id": "REGLAGE-027",
+    "description": "609 connexions UDP de 192.0.2.95 vers 198.51.100.187, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.95",
+      "dst_ip": "198.51.100.187",
+      "protocole": "UDP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 609,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "53 (100%)",
+      "duree_mediane_par_connexion_s": 0.025,
+      "duree_max_par_connexion_s": 119.785,
+      "paquets_moyens_source_vers_destination": 2.9,
+      "paquets_moyens_destination_vers_source": 2.4,
+      "octets_total_source_vers_destination": 73444,
+      "octets_total_destination_vers_source": 181428,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-028",
+    "description": "106 connexions TCP de 192.0.2.48 vers 198.51.100.173, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.48",
+      "dst_ip": "198.51.100.173",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 106,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "22 (100%)",
+      "duree_mediane_par_connexion_s": 4.913,
+      "duree_max_par_connexion_s": 12.28,
+      "paquets_moyens_source_vers_destination": 11.0,
+      "paquets_moyens_destination_vers_source": 16.5,
+      "octets_total_source_vers_destination": 106424,
+      "octets_total_destination_vers_source": 145485,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-029",
+    "description": "91 connexions TCP de 192.0.2.155 vers 198.51.100.19, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.155",
+      "dst_ip": "198.51.100.19",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 91,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "22 (100%)",
+      "duree_mediane_par_connexion_s": 0.0,
+      "duree_max_par_connexion_s": 14.489,
+      "paquets_moyens_source_vers_destination": 10.8,
+      "paquets_moyens_destination_vers_source": 16.4,
+      "octets_total_source_vers_destination": 90360,
+      "octets_total_destination_vers_source": 123525,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-030",
+    "description": "79 connexions TCP de 192.0.2.249 vers 198.51.100.142, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.249",
+      "dst_ip": "198.51.100.142",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 79,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "22 (100%)",
+      "duree_mediane_par_connexion_s": 0.001,
+      "duree_max_par_connexion_s": 13.942,
+      "paquets_moyens_source_vers_destination": 9.0,
+      "paquets_moyens_destination_vers_source": 13.2,
+      "octets_total_source_vers_destination": 60584,
+      "octets_total_destination_vers_source": 82350,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-031",
+    "description": "209 connexions TCP de 192.0.2.170 vers 198.51.100.30, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.170",
+      "dst_ip": "198.51.100.30",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 209,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "80 (100%)",
+      "duree_mediane_par_connexion_s": 102.583,
+      "duree_max_par_connexion_s": 105.718,
+      "paquets_moyens_source_vers_destination": 7.3,
+      "paquets_moyens_destination_vers_source": 1.6,
+      "octets_total_source_vers_destination": 213726,
+      "octets_total_destination_vers_source": 504,
+      "part_connexions_sans_reponse": 0.38
+    }
+  },
+  {
+    "id": "REGLAGE-032",
+    "description": "8 connexions TCP de 192.0.2.77 vers 198.51.100.127, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.77",
+      "dst_ip": "198.51.100.127",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 8,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "8080 (100%)",
+      "duree_mediane_par_connexion_s": 0.036,
+      "duree_max_par_connexion_s": 0.135,
+      "paquets_moyens_source_vers_destination": 2.5,
+      "paquets_moyens_destination_vers_source": 2.0,
+      "octets_total_source_vers_destination": 864,
+      "octets_total_destination_vers_source": 560,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-033",
+    "description": "11 connexions TCP de 192.0.2.231 vers 198.51.100.200, sur 5 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.231",
+      "dst_ip": "198.51.100.200",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 11,
+      "ports_destination_distincts": 5,
+      "ports_destination_principaux": "443 (27%), 21 (18%), 80 (18%)",
+      "duree_mediane_par_connexion_s": 0.001,
+      "duree_max_par_connexion_s": 0.001,
+      "paquets_moyens_source_vers_destination": 2.1,
+      "paquets_moyens_destination_vers_source": 1.0,
+      "octets_total_source_vers_destination": 0,
+      "octets_total_destination_vers_source": 30,
+      "part_connexions_sans_reponse": 0.0
+    }
+  },
+  {
+    "id": "REGLAGE-034",
+    "description": "10490 connexions TCP de 192.0.2.187 vers 198.51.100.245, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.187",
+      "dst_ip": "198.51.100.245",
+      "protocole": "TCP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 10490,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "80 (100%)",
+      "duree_mediane_par_connexion_s": 85.631,
+      "duree_max_par_connexion_s": 119.612,
+      "paquets_moyens_source_vers_destination": 5.6,
+      "paquets_moyens_destination_vers_source": 4.5,
+      "octets_total_source_vers_destination": 3213027,
+      "octets_total_destination_vers_source": 87408803,
+      "part_connexions_sans_reponse": 0.26
+    }
+  },
+  {
+    "id": "REGLAGE-035",
+    "description": "5 connexions UDP de 192.0.2.93 vers 198.51.100.184, sur 1 port(s) de destination, pendant une fenêtre de 60 secondes.",
+    "indicateurs": {
+      "src_ip": "192.0.2.93",
+      "dst_ip": "198.51.100.184",
+      "protocole": "UDP"
+    },
+    "caracteristiques": {
+      "fenetre_observation_s": 60,
+      "connexions": 5,
+      "ports_destination_distincts": 1,
+      "ports_destination_principaux": "53 (100%)",
+      "duree_mediane_par_connexion_s": 0.0,
+      "duree_max_par_connexion_s": 0.138,
+      "paquets_moyens_source_vers_destination": 2.0,
+      "paquets_moyens_destination_vers_source": 2.0,
+      "octets_total_source_vers_destination": 364,
+      "octets_total_destination_vers_source": 974,
+      "part_connexions_sans_reponse": 0.0
+    }
+  }
+]

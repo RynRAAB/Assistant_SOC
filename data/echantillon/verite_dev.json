@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ESSAI-001",
+    "famille": "botnet",
+    "detail": "Bot",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.8",
+    "dst_ip_reelle": "205.174.165.73",
+    "debut_fenetre": "2017-07-07 10:36:00"
+  },
+  {
+    "id": "ESSAI-002",
+    "famille": "normal",
+    "detail": "actif",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.15",
+    "dst_ip_reelle": "192.168.10.3",
+    "debut_fenetre": "2017-07-06 13:37:00"
+  },
+  {
+    "id": "ESSAI-003",
+    "famille": "scan",
+    "detail": "PortScan",
+    "purete": 1.0,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-07 13:56:00"
+  },
+  {
+    "id": "ESSAI-004",
+    "famille": "scan",
+    "detail": "PortScan",
+    "purete": 1.0,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-07 13:55:00"
+  },
+  {
+    "id": "ESSAI-005",
+    "famille": "force_brute",
+    "detail": "FTP-Patator",
+    "purete": 0.9,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-04 09:48:00"
+  },
+  {
+    "id": "ESSAI-006",
+    "famille": "force_brute",
+    "detail": "SSH-Patator",
+    "purete": 1.0,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-04 14:48:00"
+  },
+  {
+    "id": "ESSAI-007",
+    "famille": "deni_de_service",
+    "detail": "DoS Hulk",
+    "purete": 0.981,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-05 10:49:00"
+  },
+  {
+    "id": "ESSAI-008",
+    "famille": "normal",
+    "detail": "courant",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.9",
+    "dst_ip_reelle": "64.210.147.102",
+    "debut_fenetre": "2017-07-07 15:53:00"
+  },
+  {
+    "id": "ESSAI-009",
+    "famille": "botnet",
+    "detail": "Bot",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.15",
+    "dst_ip_reelle": "205.174.165.73",
+    "debut_fenetre": "2017-07-07 10:26:00"
+  },
+  {
+    "id": "ESSAI-010",
+    "famille": "deni_de_service",
+    "detail": "DoS slowloris",
+    "purete": 0.995,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-05 09:49:00"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "REGLAGE-001",
+    "famille": "force_brute",
+    "detail": "SSH-Patator",
+    "purete": 1.0,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-04 14:27:00"
+  },
+  {
+    "id": "REGLAGE-002",
+    "famille": "scan",
+    "detail": "PortScan",
+    "purete": 0.999,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-07 14:51:00"
+  },
+  {
+    "id": "REGLAGE-003",
+    "famille": "normal",
+    "detail": "actif",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.19",
+    "dst_ip_reelle": "192.168.10.3",
+    "debut_fenetre": "2017-07-04 10:06:00"
+  },
+  {
+    "id": "REGLAGE-004",
+    "famille": "normal",
+    "detail": "actif",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.5",
+    "dst_ip_reelle": "192.168.10.3",
+    "debut_fenetre": "2017-07-04 10:54:00"
+  },
+  {
+    "id": "REGLAGE-005",
+    "famille": "scan",
+    "detail": "PortScan",
+    "purete": 0.995,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-07 15:08:00"
+  },
+  {
+    "id": "REGLAGE-006",
+    "famille": "force_brute",
+    "detail": "SSH-Patator",
+    "purete": 0.978,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-04 14:09:00"
+  },
+  {
+    "id": "REGLAGE-007",
+    "famille": "normal",
+    "detail": "courant",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.14",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-07 16:05:00"
+  },
+  {
+    "id": "REGLAGE-008",
+    "famille": "botnet",
+    "detail": "Bot",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.15",
+    "dst_ip_reelle": "205.174.165.73",
+    "debut_fenetre": "2017-07-07 10:22:00"
+  },
+  {
+    "id": "REGLAGE-009",
+    "famille": "deni_de_service",
+    "detail": "DoS Slowhttptest",
+    "purete": 0.999,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-05 10:15:00"
+  },
+  {
+    "id": "REGLAGE-010",
+    "famille": "botnet",
+    "detail": "Bot",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.8",
+    "dst_ip_reelle": "205.174.165.73",
+    "debut_fenetre": "2017-07-07 10:48:00"
+  },
+  {
+    "id": "REGLAGE-011",
+    "famille": "normal",
+    "detail": "courant",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.14",
+    "dst_ip_reelle": "178.255.83.1",
+    "debut_fenetre": "2017-07-04 10:33:00"
+  },
+  {
+    "id": "REGLAGE-012",
+    "famille": "force_brute",
+    "detail": "SSH-Patator",
+    "purete": 0.99,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-04 14:56:00"
+  },
+  {
+    "id": "REGLAGE-013",
+    "famille": "normal",
+    "detail": "actif",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.15",
+    "dst_ip_reelle": "192.168.10.3",
+    "debut_fenetre": "2017-07-07 15:56:00"
+  },
+  {
+    "id": "REGLAGE-014",
+    "famille": "botnet",
+    "detail": "Bot",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.14",
+    "dst_ip_reelle": "205.174.165.73",
+    "debut_fenetre": "2017-07-07 10:38:00"
+  },
+  {
+    "id": "REGLAGE-015",
+    "famille": "botnet",
+    "detail": "Bot",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.5",
+    "dst_ip_reelle": "205.174.165.73",
+    "debut_fenetre": "2017-07-07 10:31:00"
+  },
+  {
+    "id": "REGLAGE-016",
+    "famille": "deni_de_service",
+    "detail": "DoS GoldenEye",
+    "purete": 0.987,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-05 11:17:00"
+  },
+  {
+    "id": "REGLAGE-017",
+    "famille": "botnet",
+    "detail": "Bot",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.14",
+    "dst_ip_reelle": "205.174.165.73",
+    "debut_fenetre": "2017-07-07 10:28:00"
+  },
+  {
+    "id": "REGLAGE-018",
+    "famille": "botnet",
+    "detail": "Bot",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.15",
+    "dst_ip_reelle": "205.174.165.73",
+    "debut_fenetre": "2017-07-07 10:29:00"
+  },
+  {
+    "id": "REGLAGE-019",
+    "famille": "botnet",
+    "detail": "Bot",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.9",
+    "dst_ip_reelle": "205.174.165.73",
+    "debut_fenetre": "2017-07-07 10:49:00"
+  },
+  {
+    "id": "REGLAGE-020",
+    "famille": "deni_de_service",
+    "detail": "DoS Slowhttptest",
+    "purete": 0.988,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-05 10:26:00"
+  },
+  {
+    "id": "REGLAGE-021",
+    "famille": "deni_de_service",
+    "detail": "DoS GoldenEye",
+    "purete": 0.983,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-05 11:18:00"
+  },
+  {
+    "id": "REGLAGE-022",
+    "famille": "normal",
+    "detail": "courant",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.5",
+    "dst_ip_reelle": "23.192.37.55",
+    "debut_fenetre": "2017-07-03 14:21:00"
+  },
+  {
+    "id": "REGLAGE-023",
+    "famille": "force_brute",
+    "detail": "SSH-Patator",
+    "purete": 0.98,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-04 14:57:00"
+  },
+  {
+    "id": "REGLAGE-024",
+    "famille": "deni_de_service",
+    "detail": "DoS slowloris",
+    "purete": 1.0,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-05 09:52:00"
+  },
+  {
+    "id": "REGLAGE-025",
+    "famille": "force_brute",
+    "detail": "SSH-Patator",
+    "purete": 0.98,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-04 14:14:00"
+  },
+  {
+    "id": "REGLAGE-026",
+    "famille": "deni_de_service",
+    "detail": "DoS Hulk",
+    "purete": 0.955,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-05 11:07:00"
+  },
+  {
+    "id": "REGLAGE-027",
+    "famille": "normal",
+    "detail": "actif",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.15",
+    "dst_ip_reelle": "192.168.10.3",
+    "debut_fenetre": "2017-07-05 10:15:00"
+  },
+  {
+    "id": "REGLAGE-028",
+    "famille": "force_brute",
+    "detail": "SSH-Patator",
+    "purete": 1.0,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-04 14:51:00"
+  },
+  {
+    "id": "REGLAGE-029",
+    "famille": "force_brute",
+    "detail": "SSH-Patator",
+    "purete": 1.0,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-04 14:49:00"
+  },
+  {
+    "id": "REGLAGE-030",
+    "famille": "force_brute",
+    "detail": "SSH-Patator",
+    "purete": 0.962,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-04 15:08:00"
+  },
+  {
+    "id": "REGLAGE-031",
+    "famille": "deni_de_service",
+    "detail": "DoS slowloris",
+    "purete": 1.0,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-05 10:01:00"
+  },
+  {
+    "id": "REGLAGE-032",
+    "famille": "botnet",
+    "detail": "Bot",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.8",
+    "dst_ip_reelle": "205.174.165.73",
+    "debut_fenetre": "2017-07-07 10:51:00"
+  },
+  {
+    "id": "REGLAGE-033",
+    "famille": "scan",
+    "detail": "PortScan",
+    "purete": 1.0,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-07 13:58:00"
+  },
+  {
+    "id": "REGLAGE-034",
+    "famille": "deni_de_service",
+    "detail": "DoS Hulk",
+    "purete": 0.979,
+    "src_ip_reelle": "172.16.0.1",
+    "dst_ip_reelle": "192.168.10.50",
+    "debut_fenetre": "2017-07-05 10:51:00"
+  },
+  {
+    "id": "REGLAGE-035",
+    "famille": "normal",
+    "detail": "courant",
+    "purete": 1.0,
+    "src_ip_reelle": "192.168.10.9",
+    "dst_ip_reelle": "192.168.10.3",
+    "debut_fenetre": "2017-07-05 13:26:00"
+  }
+]
