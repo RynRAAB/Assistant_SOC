@@ -3,7 +3,6 @@
 __pycache__/
 .pytest_cache/
 data/raw/
-data/clean/
 *.bat
 evaluation/cache/
 src/__pycache__/
